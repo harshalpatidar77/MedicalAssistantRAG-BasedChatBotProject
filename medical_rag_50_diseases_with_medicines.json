@@ -1,0 +1,1040 @@
+[
+  {
+    "disease": "Dengue",
+    "symptoms": [
+      "high fever",
+      "body pain",
+      "headache",
+      "rash"
+    ],
+    "possible_tests": [
+      "CBC",
+      "NS1",
+      "Platelets"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "bleeding"
+    ],
+    "precautions": [
+      "fluids",
+      "rest"
+    ],
+    "medicine_guidance": [
+      "Paracetamol (for fever, avoid self-starting NSAIDs)",
+      "Oral fluids"
+    ]
+  },
+  {
+    "disease": "Malaria",
+    "symptoms": [
+      "fever",
+      "chills",
+      "sweating",
+      "headache"
+    ],
+    "possible_tests": [
+      "Peripheral smear"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "confusion"
+    ],
+    "precautions": [
+      "hydration"
+    ],
+    "medicine_guidance": [
+      "Requires doctor-prescribed antimalarial treatment"
+    ]
+  },
+  {
+    "disease": "Typhoid",
+    "symptoms": [
+      "continuous fever",
+      "weakness",
+      "abdominal pain"
+    ],
+    "possible_tests": [
+      "Widal",
+      "Blood culture"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "dehydration"
+    ],
+    "precautions": [
+      "rest"
+    ],
+    "medicine_guidance": [
+      "Requires doctor-prescribed antibiotics"
+    ]
+  },
+  {
+    "disease": "Common Cold",
+    "symptoms": [
+      "runny nose",
+      "sneezing",
+      "cough"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "breathing issues"
+    ],
+    "precautions": [
+      "warm fluids"
+    ],
+    "medicine_guidance": [
+      "Paracetamol",
+      "Saline nasal spray"
+    ]
+  },
+  {
+    "disease": "Influenza",
+    "symptoms": [
+      "fever",
+      "body pain",
+      "dry cough"
+    ],
+    "possible_tests": [
+      "Rapid flu test"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "chest pain"
+    ],
+    "precautions": [
+      "rest"
+    ],
+    "medicine_guidance": [
+      "Paracetamol",
+      "Hydration"
+    ]
+  },
+  {
+    "disease": "COVID-19",
+    "symptoms": [
+      "fever",
+      "dry cough",
+      "loss of smell"
+    ],
+    "possible_tests": [
+      "RT-PCR"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "low oxygen"
+    ],
+    "precautions": [
+      "isolation"
+    ],
+    "medicine_guidance": [
+      "Paracetamol",
+      "Hydration"
+    ]
+  },
+  {
+    "disease": "Pneumonia",
+    "symptoms": [
+      "fever",
+      "cough",
+      "breathing difficulty"
+    ],
+    "possible_tests": [
+      "Chest Xray"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "low oxygen"
+    ],
+    "precautions": [
+      "doctor consultation"
+    ],
+    "medicine_guidance": [
+      "Requires doctor evaluation/medicines"
+    ]
+  },
+  {
+    "disease": "Bronchitis",
+    "symptoms": [
+      "cough",
+      "mucus",
+      "fatigue"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "shortness of breath"
+    ],
+    "precautions": [
+      "rest"
+    ],
+    "medicine_guidance": [
+      "Cough syrup (doctor advice)",
+      "Hydration"
+    ]
+  },
+  {
+    "disease": "Asthma",
+    "symptoms": [
+      "wheezing",
+      "chest tightness",
+      "cough"
+    ],
+    "possible_tests": [
+      "Spirometry"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "severe breathlessness"
+    ],
+    "precautions": [
+      "avoid triggers"
+    ],
+    "medicine_guidance": [
+      "Prescribed inhaler"
+    ]
+  },
+  {
+    "disease": "Tuberculosis",
+    "symptoms": [
+      "persistent cough",
+      "weight loss",
+      "night sweats"
+    ],
+    "possible_tests": [
+      "Sputum test",
+      "Chest Xray"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "coughing blood"
+    ],
+    "precautions": [
+      "medical consultation"
+    ],
+    "medicine_guidance": [
+      "Anti-TB treatment by physician"
+    ]
+  },
+  {
+    "disease": "Migraine",
+    "symptoms": [
+      "headache",
+      "nausea",
+      "light sensitivity"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "sudden severe headache"
+    ],
+    "precautions": [
+      "rest"
+    ],
+    "medicine_guidance": [
+      "Paracetamol",
+      "Doctor-prescribed migraine medicines"
+    ]
+  },
+  {
+    "disease": "Sinusitis",
+    "symptoms": [
+      "facial pain",
+      "headache",
+      "nasal congestion"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "vision changes"
+    ],
+    "precautions": [
+      "steam inhalation"
+    ],
+    "medicine_guidance": [
+      "Consult physician"
+    ]
+  },
+  {
+    "disease": "Gastritis",
+    "symptoms": [
+      "stomach pain",
+      "bloating",
+      "nausea"
+    ],
+    "possible_tests": [
+      "Endoscopy"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "blood vomiting"
+    ],
+    "precautions": [
+      "avoid spicy food"
+    ],
+    "medicine_guidance": [
+      "Antacid"
+    ]
+  },
+  {
+    "disease": "GERD",
+    "symptoms": [
+      "heartburn",
+      "acid reflux"
+    ],
+    "possible_tests": [
+      "Endoscopy"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "difficulty swallowing"
+    ],
+    "precautions": [
+      "avoid oily food"
+    ],
+    "medicine_guidance": [
+      "Antacid",
+      "Lifestyle changes"
+    ]
+  },
+  {
+    "disease": "Food Poisoning",
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "abdominal pain"
+    ],
+    "possible_tests": [
+      "Stool analysis"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "dehydration"
+    ],
+    "precautions": [
+      "ORS"
+    ],
+    "medicine_guidance": [
+      "ORS",
+      "Hydration"
+    ]
+  },
+  {
+    "disease": "Diarrhea",
+    "symptoms": [
+      "loose stools",
+      "abdominal cramps"
+    ],
+    "possible_tests": [
+      "Stool test"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "blood in stool"
+    ],
+    "precautions": [
+      "fluids"
+    ],
+    "medicine_guidance": [
+      "ORS",
+      "Zinc (doctor advice)"
+    ]
+  },
+  {
+    "disease": "Constipation",
+    "symptoms": [
+      "hard stools",
+      "abdominal discomfort"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "severe pain"
+    ],
+    "precautions": [
+      "fiber intake"
+    ],
+    "medicine_guidance": [
+      "Fiber supplement"
+    ]
+  },
+  {
+    "disease": "Appendicitis",
+    "symptoms": [
+      "right abdominal pain",
+      "fever"
+    ],
+    "possible_tests": [
+      "Ultrasound"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "severe pain"
+    ],
+    "precautions": [
+      "urgent evaluation"
+    ],
+    "medicine_guidance": [
+      "Urgent medical evaluation"
+    ]
+  },
+  {
+    "disease": "UTI",
+    "symptoms": [
+      "burning urination",
+      "frequent urination"
+    ],
+    "possible_tests": [
+      "Urine culture"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "back pain"
+    ],
+    "precautions": [
+      "water intake"
+    ],
+    "medicine_guidance": [
+      "Doctor-prescribed antibiotics"
+    ]
+  },
+  {
+    "disease": "Kidney Stones",
+    "symptoms": [
+      "back pain",
+      "blood urine"
+    ],
+    "possible_tests": [
+      "Ultrasound"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "severe pain"
+    ],
+    "precautions": [
+      "hydration"
+    ],
+    "medicine_guidance": [
+      "Hydration",
+      "Doctor advice"
+    ]
+  },
+  {
+    "disease": "Anemia",
+    "symptoms": [
+      "fatigue",
+      "pale skin",
+      "dizziness"
+    ],
+    "possible_tests": [
+      "CBC"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "chest pain"
+    ],
+    "precautions": [
+      "iron diet"
+    ],
+    "medicine_guidance": [
+      "Iron supplements"
+    ]
+  },
+  {
+    "disease": "Diabetes",
+    "symptoms": [
+      "thirst",
+      "frequent urination"
+    ],
+    "possible_tests": [
+      "HbA1c"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "confusion"
+    ],
+    "precautions": [
+      "monitor sugar"
+    ],
+    "medicine_guidance": [
+      "Doctor-prescribed diabetes medicines"
+    ]
+  },
+  {
+    "disease": "Hypertension",
+    "symptoms": [
+      "headache",
+      "dizziness"
+    ],
+    "possible_tests": [
+      "Blood pressure"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "chest pain"
+    ],
+    "precautions": [
+      "reduce salt"
+    ],
+    "medicine_guidance": [
+      "Doctor-prescribed BP medicines"
+    ]
+  },
+  {
+    "disease": "Hypotension",
+    "symptoms": [
+      "dizziness",
+      "fainting"
+    ],
+    "possible_tests": [
+      "Blood pressure"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "loss consciousness"
+    ],
+    "precautions": [
+      "fluid intake"
+    ],
+    "medicine_guidance": [
+      "Fluids",
+      "ORS"
+    ]
+  },
+  {
+    "disease": "Hypothyroidism",
+    "symptoms": [
+      "fatigue",
+      "weight gain"
+    ],
+    "possible_tests": [
+      "TSH"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "severe weakness"
+    ],
+    "precautions": [
+      "medical follow-up"
+    ],
+    "medicine_guidance": [
+      "Thyroid hormone therapy"
+    ]
+  },
+  {
+    "disease": "Hyperthyroidism",
+    "symptoms": [
+      "weight loss",
+      "palpitations"
+    ],
+    "possible_tests": [
+      "TSH"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "chest pain"
+    ],
+    "precautions": [
+      "consult doctor"
+    ],
+    "medicine_guidance": [
+      "Doctor-prescribed medicines"
+    ]
+  },
+  {
+    "disease": "Chickenpox",
+    "symptoms": [
+      "fever",
+      "itchy rash"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "breathing difficulty"
+    ],
+    "precautions": [
+      "avoid scratching"
+    ],
+    "medicine_guidance": [
+      "Calamine lotion",
+      "Paracetamol"
+    ]
+  },
+  {
+    "disease": "Measles",
+    "symptoms": [
+      "rash",
+      "fever",
+      "red eyes"
+    ],
+    "possible_tests": [
+      "Antibody test"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "breathing issues"
+    ],
+    "precautions": [
+      "isolation"
+    ],
+    "medicine_guidance": [
+      "Hydration",
+      "Vitamin A (doctor advice)"
+    ]
+  },
+  {
+    "disease": "Hepatitis A",
+    "symptoms": [
+      "jaundice",
+      "fatigue"
+    ],
+    "possible_tests": [
+      "LFT"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "confusion"
+    ],
+    "precautions": [
+      "hydration"
+    ],
+    "medicine_guidance": [
+      "Hydration"
+    ]
+  },
+  {
+    "disease": "Hepatitis B",
+    "symptoms": [
+      "fatigue",
+      "abdominal pain"
+    ],
+    "possible_tests": [
+      "HBsAg"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "severe jaundice"
+    ],
+    "precautions": [
+      "medical care"
+    ],
+    "medicine_guidance": [
+      "Doctor evaluation"
+    ]
+  },
+  {
+    "disease": "Allergic Rhinitis",
+    "symptoms": [
+      "sneezing",
+      "itchy eyes"
+    ],
+    "possible_tests": [
+      "Allergy test"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "breathing issues"
+    ],
+    "precautions": [
+      "avoid allergens"
+    ],
+    "medicine_guidance": [
+      "Antihistamines"
+    ]
+  },
+  {
+    "disease": "Conjunctivitis",
+    "symptoms": [
+      "red eyes",
+      "watering"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "vision loss"
+    ],
+    "precautions": [
+      "eye hygiene"
+    ],
+    "medicine_guidance": [
+      "Lubricating eye drops"
+    ]
+  },
+  {
+    "disease": "Otitis Media",
+    "symptoms": [
+      "ear pain",
+      "fever"
+    ],
+    "possible_tests": [
+      "Ear exam"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "hearing loss"
+    ],
+    "precautions": [
+      "medical consultation"
+    ],
+    "medicine_guidance": [
+      "Doctor evaluation"
+    ]
+  },
+  {
+    "disease": "Arthritis",
+    "symptoms": [
+      "joint pain",
+      "stiffness"
+    ],
+    "possible_tests": [
+      "Xray"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "severe swelling"
+    ],
+    "precautions": [
+      "exercise"
+    ],
+    "medicine_guidance": [
+      "Pain relief medicines (doctor advice)"
+    ]
+  },
+  {
+    "disease": "Osteoarthritis",
+    "symptoms": [
+      "knee pain",
+      "joint stiffness"
+    ],
+    "possible_tests": [
+      "Xray"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "loss mobility"
+    ],
+    "precautions": [
+      "exercise"
+    ],
+    "medicine_guidance": [
+      "Pain relief medicines"
+    ]
+  },
+  {
+    "disease": "Gout",
+    "symptoms": [
+      "joint swelling",
+      "toe pain"
+    ],
+    "possible_tests": [
+      "Uric acid"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "severe inflammation"
+    ],
+    "precautions": [
+      "avoid alcohol"
+    ],
+    "medicine_guidance": [
+      "Doctor-prescribed medicines"
+    ]
+  },
+  {
+    "disease": "Vertigo",
+    "symptoms": [
+      "spinning sensation",
+      "dizziness"
+    ],
+    "possible_tests": [
+      "clinical exam"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "speech issues"
+    ],
+    "precautions": [
+      "avoid sudden movements"
+    ],
+    "medicine_guidance": [
+      "Doctor-prescribed vertigo medicines"
+    ]
+  },
+  {
+    "disease": "Dehydration",
+    "symptoms": [
+      "thirst",
+      "weakness"
+    ],
+    "possible_tests": [
+      "electrolytes"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "confusion"
+    ],
+    "precautions": [
+      "fluids"
+    ],
+    "medicine_guidance": [
+      "ORS"
+    ]
+  },
+  {
+    "disease": "Heat Stroke",
+    "symptoms": [
+      "high temperature",
+      "confusion"
+    ],
+    "possible_tests": [
+      "temperature check"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "loss consciousness"
+    ],
+    "precautions": [
+      "cool environment"
+    ],
+    "medicine_guidance": [
+      "Cooling + emergency care"
+    ]
+  },
+  {
+    "disease": "Eczema",
+    "symptoms": [
+      "itchy skin",
+      "rash"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "infection"
+    ],
+    "precautions": [
+      "moisturizer"
+    ],
+    "medicine_guidance": [
+      "Moisturizer"
+    ]
+  },
+  {
+    "disease": "Psoriasis",
+    "symptoms": [
+      "red patches",
+      "scaly skin"
+    ],
+    "possible_tests": [
+      "skin exam"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "joint pain"
+    ],
+    "precautions": [
+      "skin care"
+    ],
+    "medicine_guidance": [
+      "Topical creams"
+    ]
+  },
+  {
+    "disease": "Peptic Ulcer",
+    "symptoms": [
+      "burning stomach pain",
+      "nausea"
+    ],
+    "possible_tests": [
+      "Endoscopy"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "blood vomiting"
+    ],
+    "precautions": [
+      "avoid NSAIDs"
+    ],
+    "medicine_guidance": [
+      "Acid-reducing medicines"
+    ]
+  },
+  {
+    "disease": "Pancreatitis",
+    "symptoms": [
+      "abdominal pain",
+      "vomiting"
+    ],
+    "possible_tests": [
+      "Lipase"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "severe pain"
+    ],
+    "precautions": [
+      "urgent evaluation"
+    ],
+    "medicine_guidance": [
+      "Urgent medical care"
+    ]
+  },
+  {
+    "disease": "Dysentery",
+    "symptoms": [
+      "bloody stool",
+      "abdominal pain"
+    ],
+    "possible_tests": [
+      "Stool test"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "dehydration"
+    ],
+    "precautions": [
+      "ORS"
+    ],
+    "medicine_guidance": [
+      "ORS"
+    ]
+  },
+  {
+    "disease": "Meningitis",
+    "symptoms": [
+      "fever",
+      "neck stiffness",
+      "headache"
+    ],
+    "possible_tests": [
+      "CSF analysis"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "confusion"
+    ],
+    "precautions": [
+      "urgent care"
+    ],
+    "medicine_guidance": [
+      "Emergency treatment"
+    ]
+  },
+  {
+    "disease": "Sepsis",
+    "symptoms": [
+      "fever",
+      "rapid heartbeat",
+      "confusion"
+    ],
+    "possible_tests": [
+      "Blood culture"
+    ],
+    "severity": "high",
+    "red_flags": [
+      "low BP"
+    ],
+    "precautions": [
+      "emergency care"
+    ],
+    "medicine_guidance": [
+      "Emergency treatment"
+    ]
+  },
+  {
+    "disease": "Sleep Apnea",
+    "symptoms": [
+      "snoring",
+      "daytime sleepiness"
+    ],
+    "possible_tests": [
+      "Sleep study"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "breathing pauses"
+    ],
+    "precautions": [
+      "weight management"
+    ],
+    "medicine_guidance": [
+      "Medical evaluation"
+    ]
+  },
+  {
+    "disease": "Vitamin D Deficiency",
+    "symptoms": [
+      "bone pain",
+      "fatigue"
+    ],
+    "possible_tests": [
+      "Vitamin D level"
+    ],
+    "severity": "low",
+    "red_flags": [
+      "severe weakness"
+    ],
+    "precautions": [
+      "sunlight exposure"
+    ],
+    "medicine_guidance": [
+      "Vitamin D supplements"
+    ]
+  },
+  {
+    "disease": "Vitamin B12 Deficiency",
+    "symptoms": [
+      "fatigue",
+      "tingling"
+    ],
+    "possible_tests": [
+      "B12 test"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "walking difficulty"
+    ],
+    "precautions": [
+      "diet improvement"
+    ],
+    "medicine_guidance": [
+      "B12 supplements"
+    ]
+  },
+  {
+    "disease": "Anxiety Disorder",
+    "symptoms": [
+      "palpitations",
+      "restlessness"
+    ],
+    "possible_tests": [
+      "clinical evaluation"
+    ],
+    "severity": "medium",
+    "red_flags": [
+      "self-harm thoughts"
+    ],
+    "precautions": [
+      "stress reduction"
+    ],
+    "medicine_guidance": [
+      "Therapy / doctor evaluation"
+    ]
+  }
+]
