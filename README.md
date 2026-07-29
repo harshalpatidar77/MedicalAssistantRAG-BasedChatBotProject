@@ -97,12 +97,6 @@ Create a `.env` file
 
 ```env
 GROQ_API_KEY=YOUR_API_KEY
-```
-
-### Run Application
-
-```bash
-streamlit run app.py
 ``` 
 
 #  Example Questions
